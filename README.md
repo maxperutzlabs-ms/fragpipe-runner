@@ -26,10 +26,10 @@ Here is a simple example of how to use the library to run a FragPipe workflow wi
 import fragpipe_runner
 
 fragpipe_runner.run_fragpipe(
-    fragpipe_dir="path/to/fragpipe_23-1",
+    fragpipe_root="path/to/fragpipe_23-1",
     workflow_path="path/to/workflow.workflow",
     manifest_path="path/to/manifest.fp-manifest",
-    output_directory="path/to/output/directory",
+    output_dir="path/to/output/directory",
 )
 ```
 
